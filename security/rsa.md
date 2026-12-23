@@ -275,5 +275,3 @@ RSA 보안 기반 위협
 - 실제 서비스에서는 RSA-OAEP, RSA-PSS와 같은 안전한 패딩 및 서명 방식을 사용해야 한다.
 
 > **한 줄 정리:** RSA는 큰 정수의 소인수분해가 어렵다는 수학적 성질을 이용해 공개키와 개인키를 생성하는 대표적인 비대칭키 암호 알고리즘이다.
-
-#Security #Cryptography #RSA #PublicKeyCryptography #TIL
